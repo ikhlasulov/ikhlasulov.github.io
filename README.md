@@ -1,8 +1,8 @@
 # ikhlasulov.github.io
 
 Personal landing page for [@ikhlasulov](https://github.com/ikhlasulov):
-offline Islamic software in C++ and native Win32 for Windows XP and later —
-Isnad (hadiths), Holy Quran and Salaat Journal — plus smaller browser tools.
+lightweight offline Islamic software in C++ and native Win32 for Windows XP–11 —
+Isnad (hadiths), Holy Quran and Salaat Journal — plus smaller browser tools. Free, with no ads, accounts, telemetry or donations.
 
 **Live site:** https://ikhlasulov.github.io/
 

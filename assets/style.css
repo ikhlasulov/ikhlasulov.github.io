@@ -43,3 +43,10 @@ html[data-mode=light]{color-scheme:light}html[data-mode=dark]{color-scheme:dark}
 @media(max-width:800px){.project.quran .shot{order:0}}
 
 @media(max-width:800px){.rail nav{gap:0}.rail-item{width:auto;flex:1;min-width:0}}
+
+/* Quote section (Abu Adel translation, verbatim) */
+.quote{padding:8px 0 48px}
+.quote blockquote{margin:0;padding:36px 40px;border-radius:40px 40px 40px 12px;background:var(--md-sys-color-surface-container-low);border:1px solid var(--md-sys-color-outline-variant)}
+.quote p{font-size:clamp(20px,2.1vw,27px);line-height:1.55;font-weight:500;letter-spacing:-.01em}
+.quote cite{display:block;margin-top:18px;font-style:normal;font-size:14px;color:var(--md-sys-color-on-surface-variant)}
+@media(max-width:800px){.quote{padding:4px 0 32px}.quote blockquote{padding:26px 24px;border-radius:28px 28px 28px 10px}.quote p{font-size:19px}}
