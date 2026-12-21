@@ -52,9 +52,8 @@ html[data-mode=light]{color-scheme:light}html[data-mode=dark]{color-scheme:dark}
 @media(max-width:800px){.quote{padding:4px 0 32px}.quote blockquote{padding:26px 24px;border-radius:28px 28px 28px 10px}.quote p{font-size:19px}}
 
 /* Compatibility philosophy section */
-.philosophy{display:block;padding:12px 0 56px}
+.philosophy{display:block;width:100%;padding:12px 0 56px}
 .philosophy h2{font-size:clamp(34px,4vw,54px)}
-.philosophy .lead{max-width:100%;margin-top:20px}
-.philosophy .actions{margin-top:26px;justify-content:flex-start}
+.philosophy .lead{width:100%;max-width:none;margin-top:20px}
 .philosophy .lead a{color:var(--md-sys-color-primary);font-weight:600}
-@media(max-width:800px){.philosophy{padding:8px 0 40px}.philosophy .actions{justify-content:flex-start}}
+@media(max-width:800px){.philosophy{padding:8px 0 40px}}
