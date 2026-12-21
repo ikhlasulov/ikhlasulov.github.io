@@ -47,8 +47,9 @@ semantics and keyboard dismissal.
 - Shape inspiration: expressive-profile, MIT, see
   `LICENSES/MIT-Expressive-Profile.txt`.
 - Avatar: the author's own photo.
-- Screenshots: taken from the author's own projects, Namaz (GPL-3.0-only) and
-  OpenRPM (GPL-3.0-only).
+- Screenshots: taken from the author's own projects, Isnad, Holy Quran and
+  Salaat Journal (GPL-3.0-only), built with C++ and native Win32 for
+  Windows XP and later.
 
 ## Русский
 

@@ -1,7 +1,8 @@
 # ikhlasulov.github.io
 
-Personal landing page for [@ikhlasulov](https://github.com/ikhlasulov): the
-Linux apps Namaz and OpenRPM, plus smaller browser tools.
+Personal landing page for [@ikhlasulov](https://github.com/ikhlasulov):
+offline Islamic software in C++ and native Win32 for Windows XP and later —
+Isnad (hadiths), Holy Quran and Salaat Journal — plus smaller browser tools.
 
 **Live site:** https://ikhlasulov.github.io/
 
@@ -28,7 +29,7 @@ alternates. `sitemap.xml` lists both pages.
   the end) and `assets/tokens.css` (generated Material color roles; do not edit
   by hand).
 - Script: `assets/site.js`.
-- Images: `assets/avatar.jpg`, `assets/namaz-*.png`, `assets/openrpm-*.png`.
+- Images: `assets/avatar.jpg`, `assets/isnad.png`, `assets/quran.png`, `assets/salaat.png`.
 
 Preview locally:
 
