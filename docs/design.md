@@ -49,8 +49,10 @@ semantics and keyboard dismissal.
 - Avatar: the author's own photo.
 - Screenshots: taken from the author's own projects, Isnad, Holy Quran and
   Salaat Journal (GPL-3.0-only), built with C++ and native Win32 for
-  Windows XP–11. The Quran 2:148 quotation is the exact unabridged Russian
-  translation by Abu Adel from the quran-offline project data.
+  Windows XP–11. The Russian Quran 2:148 quotation is the exact unabridged
+  translation by Abu Adel from the quran-offline project data; the English
+  page uses a faithful English rendering of Abu Adel’s translation with the
+  same bracketed clarifications.
 
 ## Русский
 
