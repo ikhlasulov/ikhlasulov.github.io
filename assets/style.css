@@ -26,7 +26,7 @@ html[data-mode=light]{color-scheme:light}html[data-mode=dark]{color-scheme:dark}
 /* Adaptations for ikhlasulov.github.io (GPL-3.0-only) */
 .project.isnad .app-icon{background:var(--accent-a-container);color:var(--on-accent-a-container)}
 .project.quran .app-icon{background:var(--accent-b-container);color:var(--on-accent-b-container);border-radius:24px 12px 24px 12px}
-.project.quran .shot{order:-1}
+.project.isnad .shot{order:-1}
 .project.salaat .app-icon{background:var(--md-sys-color-tertiary-container);color:var(--md-sys-color-on-tertiary-container);border-radius:12px 24px 12px 24px}
 .shot.isnad{background:var(--accent-a-container);color:var(--on-accent-a-container)}
 .shot.quran{background:var(--accent-b-container);color:var(--on-accent-b-container)}
@@ -40,7 +40,7 @@ html[data-mode=light]{color-scheme:light}html[data-mode=dark]{color-scheme:dark}
 .more-card .icon{width:28px;height:28px;color:var(--md-sys-color-primary)}
 .more-card strong{font-size:20px;letter-spacing:-.02em}
 .more-card span{font-size:13px;color:var(--md-sys-color-on-surface-variant)}
-@media(max-width:800px){.project.quran .shot{order:0}}
+@media(max-width:800px){.project.isnad .shot{order:0}}
 
 @media(max-width:800px){.rail nav{gap:0}.rail-item{width:auto;flex:1;min-width:0}}
 
